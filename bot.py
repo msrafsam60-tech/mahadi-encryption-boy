@@ -27,8 +27,8 @@ BOT_USERNAME = "@H4X_ENCRYPTION_BOT"
 PORT = int(os.environ.get("PORT", 8080))
 
 # 📢 মাস্ট-জয়েন চ্যানেল/গ্রুপ কনফিগারেশন
-FORCE_SUB_CHANNEL = "@c8danM8eKttmN2I1"
-FORCE_SUB_URL = "https://t.me/+c8danM8eKttmN2I1"
+FORCE_SUB_CHANNEL = "@H4X_VIP_VV"
+FORCE_SUB_URL = "https://t.me/H4X_VIP_VV"
 
 # টেলিগ্রাম হাই-টাইমআউট অপ্টিমাইজেশন
 telebot.apihelper.READ_TIMEOUT = 180
